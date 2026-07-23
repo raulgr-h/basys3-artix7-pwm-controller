@@ -1,0 +1,23 @@
+# Normalize text files in the repository
+* text=auto
+
+# Source and project files
+*.v text
+*.sv text
+*.vh text
+*.xdc text
+*.tcl text
+*.xpr text
+*.md text
+*.gitignore text
+*.gitattributes text
+
+# Keep generated binary formats binary if added later
+*.bit binary
+*.ltx binary
+*.dcp binary
+*.wdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

@@ -1,0 +1,28 @@
+# Vivado generated directories
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Vivado temporary and generated files
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.ltx
+*.wdb
+*.pb
+*.rpt
+
+# Local Vivado state
+.Xil/
+*.backup.jou
+*.backup.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
