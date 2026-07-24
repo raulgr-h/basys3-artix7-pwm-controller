@@ -20,12 +20,21 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module pwm_compare(
-    input wire [9:0]    count,
-    input wire [9:0]    duty_count,
-    output wire         pwm_out
-    );
+module pwm_compare #(
+    parameter integer MIN_DUTY_COUNT = 6
+)(
+    input  wire [9:0] count,
+    input  wire [9:0] duty_count,
+    output wire       pwm_out
+);
 
-assign pwm_out = (count < duty_count);
+    wire [9:0] effective_duty_count;
+
+        assign effective_duty_count =
+            (duty_count == 0) ? 10'd0 :
+            (duty_count < MIN_DUTY_COUNT) ? MIN_DUTY_COUNT :
+                                    duty_count;
+
+        assign pwm_out = (count < effective_duty_count);
 
 endmodule

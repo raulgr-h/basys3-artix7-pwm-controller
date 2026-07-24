@@ -33,13 +33,15 @@ module top(
     
     wire [9:0] count;
     wire [9:0] duty_count;
+    wire       pwm_hi;
+    wire       pwm_lo;
     
     
     //assign duty_count = 10'd500;
     assign duty_count = {duty_sw, 6'b000000};
     assign duty_debug = duty_sw;
-    assign hi_debug =   pwm_out;
-    assign lo_debug =   ~pwm_out;
+    assign hi_debug =   pwm_hi;
+    assign lo_debug =   pwm_lo;
     
     counter counter_inst(
         .clk    (clk),
@@ -52,6 +54,16 @@ module top(
         .duty_count (duty_count),
         .pwm_out    (pwm_out)
         );
+
+    deadtime_generator #(
+        .DEADTIME_CYCLES(5)
+    ) deadtime_inst (
+        .clk       (clk),
+        .rst       (rst),
+        .pwm_base  (pwm_out),
+        .pwm_hi    (pwm_hi),
+        .pwm_lo    (pwm_lo)
+    );
         
     assign led0 = pwm_out;
     
