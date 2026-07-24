@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="pwm_chain_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="pwm_chain_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="195.001 ns"></ZoomEndTime>
+      <Cursor1Time time="195.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/pwm_chain_tb/checking" type="logic">
+      <obj_property name="ElementShortName">checking</obj_property>
+      <obj_property name="ObjectShortName">checking</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/expected_base_counts" type="array">
+      <obj_property name="ElementShortName">expected_base_counts[31:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_base_counts[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/expected_hi_counts" type="array">
+      <obj_property name="ElementShortName">expected_hi_counts[31:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_hi_counts[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/t_base_rise" type="other">
+      <obj_property name="ElementShortName">t_base_rise</obj_property>
+      <obj_property name="ObjectShortName">t_base_rise</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/t_hi_rise" type="other">
+      <obj_property name="ElementShortName">t_hi_rise</obj_property>
+      <obj_property name="ObjectShortName">t_hi_rise</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/t_hi_fell" type="other">
+      <obj_property name="ElementShortName">t_hi_fell</obj_property>
+      <obj_property name="ObjectShortName">t_hi_fell</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/t_lo_fell" type="other">
+      <obj_property name="ElementShortName">t_lo_fell</obj_property>
+      <obj_property name="ObjectShortName">t_lo_fell</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/base_rise_valid" type="logic">
+      <obj_property name="ElementShortName">base_rise_valid</obj_property>
+      <obj_property name="ObjectShortName">base_rise_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/hi_rise_valid" type="logic">
+      <obj_property name="ElementShortName">hi_rise_valid</obj_property>
+      <obj_property name="ObjectShortName">hi_rise_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/hi_fall_valid" type="logic">
+      <obj_property name="ElementShortName">hi_fall_valid</obj_property>
+      <obj_property name="ObjectShortName">hi_fall_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/lo_fall_valid" type="logic">
+      <obj_property name="ElementShortName">lo_fall_valid</obj_property>
+      <obj_property name="ObjectShortName">lo_fall_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/measured_width" type="other">
+      <obj_property name="ElementShortName">measured_width</obj_property>
+      <obj_property name="ObjectShortName">measured_width</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/duty_count" type="array">
+      <obj_property name="ElementShortName">duty_count[9:0]</obj_property>
+      <obj_property name="ObjectShortName">duty_count[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/count" type="array">
+      <obj_property name="ElementShortName">count[9:0]</obj_property>
+      <obj_property name="ObjectShortName">count[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/pwm_base" type="logic">
+      <obj_property name="ElementShortName">pwm_base</obj_property>
+      <obj_property name="ObjectShortName">pwm_base</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/pwm_hi" type="logic">
+      <obj_property name="ElementShortName">pwm_hi</obj_property>
+      <obj_property name="ObjectShortName">pwm_hi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/pwm_lo" type="logic">
+      <obj_property name="ElementShortName">pwm_lo</obj_property>
+      <obj_property name="ObjectShortName">pwm_lo</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/DEADTIME_CYCLES" type="array">
+      <obj_property name="ElementShortName">DEADTIME_CYCLES[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DEADTIME_CYCLES[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/MIN_DUTY_COUNT" type="array">
+      <obj_property name="ElementShortName">MIN_DUTY_COUNT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MIN_DUTY_COUNT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/CLK_PERIOD_NS" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD_NS</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD_NS</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_chain_tb/TOL_NS" type="other">
+      <obj_property name="ElementShortName">TOL_NS</obj_property>
+      <obj_property name="ObjectShortName">TOL_NS</obj_property>
+   </wvobject>
+</wave_config>

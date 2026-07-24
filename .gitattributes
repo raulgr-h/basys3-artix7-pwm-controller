@@ -11,6 +11,7 @@
 *.md text
 *.gitignore text
 *.gitattributes text
+*.wcfg text
 
 # Keep generated binary formats binary if added later
 *.bit binary
