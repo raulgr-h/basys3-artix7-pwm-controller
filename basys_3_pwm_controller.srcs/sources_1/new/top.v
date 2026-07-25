@@ -35,13 +35,15 @@ module top(
     wire [9:0] duty_count;
     wire       pwm_hi;
     wire       pwm_lo;
+    wire       pwm_enable;
     
     
     //assign duty_count = 10'd500;
     assign duty_count = {duty_sw, 6'b000000};
     assign duty_debug = duty_sw;
-    assign hi_debug =   pwm_hi;
-    assign lo_debug =   pwm_lo;
+    assign pwm_enable = (duty_count != 10'd0);
+    assign hi_debug = pwm_enable ? pwm_hi : 1'b0;
+    assign lo_debug = pwm_enable ? pwm_lo : 1'b0;
     
     counter counter_inst(
         .clk    (clk),
